@@ -4,32 +4,22 @@ A desktop application for roommates to manage their housekeeping tasks.
 
 No more arguing on who is supposed to clean the kitchen or vacuum the dining room, all housekeeping todos can be managed with Roommates, Simplified. Just create a room, add your roommates, and start adding tasks.
 
-![Screen_Shot_2022-12-05_at_2.08.03_PM](uploads/8c8cbf7319a775474d72910ada6443dc/Screen_Shot_2022-12-05_at_2.08.03_PM.png)
-
-Team 212
-
-Team Members: Albina, Erfan, Rohan, Kabir
-
-## Project Details
-
-* [Project Plan](https://git.uwaterloo.ca/emehdiza/cs346-project-f22/-/wikis/Project-Plan)
-* [Requirements](https://git.uwaterloo.ca/emehdiza/cs346-project-f22/-/wikis/Requirements)
-* [Technical impact](https://git.uwaterloo.ca/emehdiza/cs346-project-f22/-/wikis/Technical-impact)
-* [Analysis & Design](https://git.uwaterloo.ca/emehdiza/cs346-project-f22/-/wikis/Analysis-and-design)
-* [Implementation](https://git.uwaterloo.ca/emehdiza/cs346-project-f22/-/wikis/Implementation)
-* [Testing](https://git.uwaterloo.ca/emehdiza/cs346-project-f22/-/wikis/Testing)
+![Screen_Shot_2022-12-05_at_2 08 03_PM](https://user-images.githubusercontent.com/68251969/208228008-e68bc238-2a54-458e-b608-411af1d6d9a7.png)
 
 ## Usage Instructions
 
-The video tutorial includes all basic instructions for the application.
-
-![Roommates__Simplified](uploads/814cd26e865ffc3707ec8a4697b3a715/Roommates__Simplified.mov)
+The video tutorial includes all the basic instructions for the application.
 
 #### Login / Register
 
-**Register** - enter your email, username and password. Then, join a room (enter existing room code) or create a new room (generate new room code for yourself and your roommates). (Hotkey: "enter" key to register)
+**Register** - enter your email, username and password. Then, join a room (enter existing room code) or create a new room (generate new room code for 
+![Screen_Shot_2022-12-05_at_2 12 07_PM](https://user-images.githubusercontent.com/68251969/208228046-171a3f96-83eb-4c30-876d-0d9c623b6d74.png)
 
-![Screen_Shot_2022-12-05_at_2.12.07_PM](uploads/dcb9ad25486e6bbc70cd60fa0cf63c79/Screen_Shot_2022-12-05_at_2.12.07_PM.png)**Login** - enter your existing username and password to access your account. (Hotkey: "enter" key to login)
+![Screen_Shot_2022-12-05_at_2 12 07_PM](https://user-images.githubusercontent.com/68251969/208228043-f94e6780-f5da-4f4b-b624-f4ee4bc54d64.png)
+yourself and your roommates). (Hotkey: "enter" key to register)
+
+
+**Login** - enter your existing username and password to access your account. (Hotkey: "enter" key to login)
 
 ![Screen_Shot_2022-12-05_at_2.10.37_PM](uploads/fc0ddb4da9eca0478b8d0588e318e585/Screen_Shot_2022-12-05_at_2.10.37_PM.png)
 
